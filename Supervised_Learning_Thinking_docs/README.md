@@ -1,2 +1,0 @@
-# Supervised_Learning_Thinking_docs
-Supervised Learning Thinking docs
